@@ -13,37 +13,42 @@ and led a backend team at Bridgenote Asia. I care about code that is easy to rea
 
 ### What I work on
 
-- **Go services**: microservices with Gin, gRPC and NATS, using shared libraries, with tests for every change.
-- **Laravel APIs**: REST APIs for accounting, inventory, HR and e-commerce platforms, from legacy upgrades to new builds.
-- **Performance**: query tuning and caching. At Bridgenote I cut average database load by about 40%.
-- **Security**: CVE triage and dependency upgrades, plus code review focused on authorization and input validation.
-
-### Selected projects
-
-| Project | What it does | Stack |
-| --- | --- | --- |
-| [DevTrack](https://github.com/flockyn/devtrack) | Turns your Git activity into a written work log: hooks record it, an AI writes it up. | Go, Homebrew, Scoop |
-| [Hexyn AWS](https://github.com/flockyn/hexyn-aws) | Terminal app that pulls an ECS task's SSM Parameter Store settings into `.env` files. | Go, Bubble Tea, AWS |
-| [go-spreadsheet](https://github.com/cndrsdrmn/go-spreadsheet) | Library and CLI that reads and writes spreadsheets with millions of rows without running out of memory. | Go |
-| [Dialed](https://github.com/flockyn/dialed) | Claude Code plugin that takes work from a tracker card to a tested, merged pull request. | Claude Code |
-| [Laravel packages](https://packagist.org/packages/cndrsdrmn/) | [Passwords](https://github.com/cndrsdrmn/passwords) (OTP reset), [Laravel Failures](https://github.com/cndrsdrmn/laravel-failures), [Eloquent Unique Attributes](https://github.com/cndrsdrmn/eloquent-unique-attributes), [Short URL](https://github.com/cndrsdrmn/short-url) | PHP, Laravel |
-
-### Open-source contributions
-
-- [pestphp/pest#1351](https://github.com/pestphp/pest/pull/1351): a fix to the Laravel preset in the Pest testing framework.
-- [nWidart/laravel-modules#2108](https://github.com/nWidart/laravel-modules/pull/2108): configurable coverage paths.
+- Designing and running **Go microservices** with Gin, gRPC and NATS, on shared libraries, so every service behaves the same way.
+- Building **Laravel APIs** for accounting, inventory, HR and commerce platforms, and moving legacy code onto modern stacks without downtime.
+- Making slow systems fast through **query tuning and caching**: at Bridgenote, I cut average database load by about 40%.
+- Keeping services **secure**: triaging CVEs, upgrading dependencies, and reviewing code for authorization and input validation.
+- Leading through **code review and releases**: I've led a team of seven, and I take my changes from testing through to production.
 
 ### Tech stack
 
-**Languages:** Go, PHP, SQL, JavaScript, Python<br>
-**Frameworks:** Gin, Laravel, Lumen, Vue.js, Nuxt<br>
-**APIs and messaging:** REST, gRPC, GraphQL, NATS, webhooks<br>
-**Data:** PostgreSQL, MySQL, MongoDB, Redis, Elasticsearch<br>
-**Infrastructure:** Docker, AWS, GCP, GitHub Actions, GitLab CI, SonarQube
+**Languages**<br>
+<img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go">
+<img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
 
-### Certifications
+**Frameworks**<br>
+<img src="https://img.shields.io/badge/Gin-008ECF?style=flat-square&logo=gin&logoColor=white" alt="Gin">
+<img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel">
+<img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue.js">
+<img src="https://img.shields.io/badge/Nuxt-00DC82?style=flat-square&logo=nuxt&logoColor=black" alt="Nuxt">
 
-HackerRank: [Software Engineer](https://www.hackerrank.com/certificates/527c974544ed) ·
-[REST API (Intermediate)](https://www.hackerrank.com/certificates/b4aa02e5f15c) ·
-[SQL (Advanced)](https://www.hackerrank.com/certificates/34e9a2c60faf) ·
-[SQL (Intermediate)](https://www.hackerrank.com/certificates/20b13d2f155f)
+**APIs and messaging**<br>
+<img src="https://img.shields.io/badge/gRPC-244C5A?style=flat-square" alt="gRPC">
+<img src="https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white" alt="GraphQL">
+<img src="https://img.shields.io/badge/NATS-27AAE1?style=flat-square&logo=natsdotio&logoColor=white" alt="NATS">
+
+**Data**<br>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB">
+<img src="https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white" alt="Redis">
+<img src="https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white" alt="Elasticsearch">
+
+**Infrastructure**<br>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+<img src="https://img.shields.io/badge/AWS-FF9900?style=flat-square" alt="AWS">
+<img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud">
+<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
+<img src="https://img.shields.io/badge/GitLab%20CI-FC6D26?style=flat-square&logo=gitlab&logoColor=white" alt="GitLab CI">
+<img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqubeserver&logoColor=white" alt="SonarQube">
