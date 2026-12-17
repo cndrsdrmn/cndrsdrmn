@@ -1,8 +1,6 @@
 ## Hi, I'm Candra Sudirman
 
-**Backend Developer · Go and PHP/Laravel · Bandung, Indonesia (UTC+7)**
-
-I've been building APIs and backend services since 2016. Right now I'm a backend developer at **Ako Media Asia**, where I
+I've been building APIs and backend services since 2016. Right now I'm at **Ako Media Asia**, where I
 maintain and build Go microservices for an enterprise client's commerce platform. Before that I worked as a freelancer
 and led a backend team at Bridgenote Asia. I care about code that is easy to read, well tested, and safe to change.
 
