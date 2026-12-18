@@ -11,11 +11,11 @@ and led a backend team at Bridgenote Asia. I care about code that is easy to rea
 
 ### What I work on
 
-- Designing and running **Go microservices** with Gin, gRPC and NATS, on shared libraries, so every service behaves the same way.
-- Building **Laravel APIs** for accounting, inventory, HR and commerce platforms, and moving legacy code onto modern stacks without downtime.
-- Making slow systems fast through **query tuning and caching**: at Bridgenote, I cut average database load by about 40%.
-- Keeping services **secure**: triaging CVEs, upgrading dependencies, and reviewing code for authorization and input validation.
-- Leading through **code review and releases**: I've led a team of seven, and I take my changes from testing through to production.
+- **Go microservices:** I build and maintain services with Gin, gRPC and NATS on shared team libraries, so they all behave consistently.
+- **Laravel APIs:** I build REST APIs for accounting, inventory, HR and commerce platforms, and migrate legacy apps one module at a time with no downtime.
+- **Performance:** I tune queries and add caching where it counts. At Bridgenote, that cut average database load by about 40%.
+- **Security:** I triage CVEs, upgrade dependencies, and review code for authorization and input validation.
+- **Leadership:** I've led a team of seven, reviewed every backend change before merge, and own my releases from testing to production.
 
 ### Tech stack
 
