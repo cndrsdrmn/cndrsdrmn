@@ -9,7 +9,7 @@ and led a backend team at Bridgenote Asia. I care about code that is easy to rea
 [![Email](https://img.shields.io/badge/Email-iam.cndrsdrmn%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:iam.cndrsdrmn@gmail.com)
 [![CV](https://img.shields.io/badge/CV-PDF-555?style=flat-square)](https://cndrsdrmn.github.io/assets/files/Candra_Sudirman_CV.pdf)
 
-### Experience at a glance
+### What I work on
 
 - **Go microservices:** building and maintaining services with Gin, gRPC and NATS on shared libraries, so they all behave consistently.
 - **Laravel APIs:** REST APIs for accounting, inventory, HR, e-sports and commerce platforms, and migrating legacy apps to Laravel without downtime.
