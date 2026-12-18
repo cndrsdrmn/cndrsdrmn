@@ -9,13 +9,13 @@ and led a backend team at Bridgenote Asia. I care about code that is easy to rea
 [![Email](https://img.shields.io/badge/Email-iam.cndrsdrmn%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:iam.cndrsdrmn@gmail.com)
 [![CV](https://img.shields.io/badge/CV-PDF-555?style=flat-square)](https://cndrsdrmn.github.io/assets/files/Candra_Sudirman_CV.pdf)
 
-### What I work on
+### Experience at a glance
 
-- **Go microservices:** I build and maintain services with Gin, gRPC and NATS on shared team libraries, so they all behave consistently.
-- **Laravel APIs:** I build REST APIs for accounting, inventory, HR and commerce platforms, and migrate legacy apps one module at a time with no downtime.
-- **Performance:** I tune queries and add caching where it counts. At Bridgenote, that cut average database load by about 40%.
-- **Security:** I triage CVEs, upgrade dependencies, and review code for authorization and input validation.
-- **Leadership:** I've led a team of seven, reviewed every backend change before merge, and own my releases from testing to production.
+- **Go microservices:** building and maintaining services with Gin, gRPC and NATS on shared libraries, so they all behave consistently.
+- **Laravel APIs:** REST APIs for accounting, inventory, HR, e-sports and commerce platforms, and migrating legacy apps to Laravel without downtime.
+- **Performance:** query tuning and caching that cut average database load by about 40%, and moving the busiest APIs to lighter, faster services.
+- **Security:** triaging CVEs, upgrading dependencies, and building role-based access control, with code review focused on authorization and input validation.
+- **Leadership:** leading a team of seven, reviewing every backend change before merge, and taking releases from testing to production.
 
 ### Tech stack
 
